@@ -134,7 +134,8 @@ const LiquidGlass: FC<LiquidGlassProps> = ({
         style={{
           boxShadow:
             // '0 6px 6px rgba(0, 0, 0, 0.2), 0 0 20px rgba(0, 0, 0, 0.1)',
-            'rgba(255, 255, 255, 0.5) 4.028px 4.028px 0.671px -4.699px inset, rgb(179, 179, 179) 2.685px 2.685px 1.343px -2.685px inset, rgb(179, 179, 179) -2.685px -2.685px 1.343px -2.685px inset, rgba(89, 89, 89, 0.6) 0px 0px 29.535px 0px inset',
+            // 'rgba(255, 255, 255, 0.5) 4.028px 4.028px 0.671px -4.699px inset, rgb(179, 179, 179) 2.685px 2.685px 1.343px -2.685px inset, rgb(179, 179, 179) -2.685px -2.685px 1.343px -2.685px inset, rgba(89, 89, 89, 0.6) 0px 0px 29.535px 0px inset',
+            'rgba(255, 255, 255, 0.7) 6px 6px 3px -6px inset, rgba(255, 138, 138, 0.75) -7px -7px 3px -7px inset',
           ...style,
         }}
         {...rest}
@@ -142,7 +143,7 @@ const LiquidGlass: FC<LiquidGlassProps> = ({
         <div
           className="absolute inset-0 z-0 overflow-hidden"
           style={{
-            backdropFilter: `blur(${backdropBlur}px)`,
+            // backdropFilter: `blur(${backdropBlur}px)`,
             WebkitBackdropFilter: `blur(${backdropBlur}px)`,
             filter: `url(#${cleanFilterId})`,
             isolation: 'isolate',
